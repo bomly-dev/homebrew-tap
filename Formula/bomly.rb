@@ -5,13 +5,13 @@
 class Bomly < Formula
   desc "Free, open-source CLI for dependency intelligence and SBOM analysis"
   homepage "https://bomly.dev/cli"
-  version "0.30.1"
+  version "0.30.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_darwin_amd64.tar.gz"
-      sha256 "3a95260589df70337737cda973b69b757cae57469e8a8f9daa54d6636a8103ed"
+      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.2/bomly_0.30.2_darwin_amd64.tar.gz"
+      sha256 "656783e9e914b18d2734207b92462aabd6a13ff78d515ddbebe319fc6292830d"
 
       define_method(:install) do
         bin.install "bomly"
@@ -20,8 +20,8 @@ class Bomly < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_darwin_arm64.tar.gz"
-      sha256 "ce153de21d2df797878b202f4a9a5affcb533d4d335370b4ff2ffc9d5fbf0a10"
+      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.2/bomly_0.30.2_darwin_arm64.tar.gz"
+      sha256 "b3b38274aef5a45fb175a06837d0c0dcf8c7e9263c0e855bafc76f1f10161aa1"
 
       define_method(:install) do
         bin.install "bomly"
@@ -33,8 +33,8 @@ class Bomly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_linux_amd64.tar.gz"
-      sha256 "9234e2b962249a6b73191fde32a61ca39baf4ba44b2d4409f6d6e485856c5234"
+      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.2/bomly_0.30.2_linux_amd64.tar.gz"
+      sha256 "af5f1ec5dc57c9e8ca5e44748f331de70b87c8ff5d9c34079d5c5654b0267a54"
       define_method(:install) do
         bin.install "bomly"
         doc.install "LICENSE", "NOTICE"
@@ -42,8 +42,8 @@ class Bomly < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_linux_arm64.tar.gz"
-      sha256 "edb6fbb9c1858b71dd501201f86dddc06c7c2fb10119157766d3bc10e7f5414e"
+      url "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.2/bomly_0.30.2_linux_arm64.tar.gz"
+      sha256 "00dfb85c888f24cb8c137aa18b51a992cd386f234492b630fd782d9b18211878"
       define_method(:install) do
         bin.install "bomly"
         doc.install "LICENSE", "NOTICE"
